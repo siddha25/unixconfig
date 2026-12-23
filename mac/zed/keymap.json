@@ -1,0 +1,144 @@
+// Converted from VS Code keybindings
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-shift-k": "pane::ActivateNextItem",
+      "ctrl-shift-j": "pane::ActivatePreviousItem",
+      "ctrl-alt-k": "pane::SwapItemRight",
+      "ctrl-alt-j": "pane::SwapItemLeft",
+      "ctrl-shift-;": "pane::CloseActiveItem",
+      "ctrl-:": "pane::CloseActiveItem",
+      "ctrl-shift-e": "workspace::ToggleBottomDock",
+      "ctrl-shift-`": "workspace::NewCenterTerminal",
+      "ctrl-~": "workspace::NewCenterTerminal",
+      "alt-g p": "pane::TogglePinTab",
+      "alt-g t": "workspace::NewCenterTerminal",
+      "alt-g s": "git_panel::Toggle",
+      "alt-g d": "git::Diff",
+      "alt-g e": "project_panel::Toggle",
+      "alt-g l": "workspace::ToggleLeftDock",
+      "alt-g r": "workspace::ToggleRightDock",
+      "alt-g z": "workspace::ToggleAllDocks",
+      "ctrl-shift-f": "pane::DeploySearch",
+      "ctrl-shift-p": "command_palette::Toggle",
+      "alt-g f": "file_finder::Toggle",
+      "ctrl-x f": "file_finder::Toggle",
+      "ctrl-x ctrl-f": "file_finder::Toggle",
+      "alt-g m": [
+        "workspace::NewCenterTerminal",
+        {
+          "local": true
+        }
+      ]
+    }
+  },
+  {
+    "context": "Terminal",
+    "bindings": {
+      "ctrl-shift-k": "pane::ActivateNextItem",
+      "ctrl-shift-j": "pane::ActivatePreviousItem",
+      "ctrl-alt-k": "pane::SwapItemRight",
+      "ctrl-alt-j": "pane::SwapItemLeft",
+      "ctrl-shift-;": "pane::CloseActiveItem",
+      "ctrl-:": "pane::CloseActiveItem",
+      "ctrl-shift-e": "workspace::ToggleBottomDock",
+      "ctrl-shift-`": "workspace::NewCenterTerminal",
+      "ctrl-~": "workspace::NewCenterTerminal",
+      "alt-g p": "pane::TogglePinTab",
+      "alt-g t": "workspace::NewCenterTerminal",
+      "alt-g s": "git_panel::Toggle",
+      "alt-g d": "git::Diff",
+      "alt-g e": "project_panel::Toggle",
+      "alt-g l": "workspace::ToggleLeftDock",
+      "alt-g r": "workspace::ToggleRightDock",
+      "alt-g z": "workspace::ToggleAllDocks",
+      "ctrl-shift-f": "pane::DeploySearch",
+      "ctrl-shift-p": "command_palette::Toggle",
+      "alt-g f": "file_finder::Toggle",
+      "alt-g m": [
+        "workspace::NewCenterTerminal",
+        {
+          "local": true
+        }
+      ],
+      "ctrl-shift-v": "terminal::Paste",
+      "ctrl-shift-c": "terminal::Copy"
+    }
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-shift-k": "pane::ActivateNextItem",
+      "ctrl-shift-j": "pane::ActivatePreviousItem",
+      "ctrl-alt-k": "pane::SwapItemRight",
+      "ctrl-alt-j": "pane::SwapItemLeft",
+      "ctrl-shift-;": "pane::CloseActiveItem",
+      "ctrl-:": "pane::CloseActiveItem",
+      "ctrl-shift-e": "workspace::ToggleBottomDock",
+      "ctrl-shift-`": "workspace::NewCenterTerminal",
+      "ctrl-~": "workspace::NewCenterTerminal",
+      "alt-g p": "pane::TogglePinTab",
+      "alt-g t": "workspace::NewCenterTerminal",
+      "alt-g s": "git_panel::Toggle",
+      "alt-g d": "git::Diff",
+      "alt-g e": "project_panel::Toggle",
+      "alt-g l": "workspace::ToggleLeftDock",
+      "alt-g r": "workspace::ToggleRightDock",
+      "alt-g z": "workspace::ToggleAllDocks",
+      "ctrl-shift-f": "pane::DeploySearch",
+      "ctrl-shift-p": "command_palette::Toggle",
+      "alt-g f": "file_finder::Toggle",
+      "ctrl-x f": "file_finder::Toggle",
+      "ctrl-x ctrl-f": "file_finder::Toggle",
+      "ctrl-z": "editor::Undo",
+      "ctrl-shift-z": "editor::Redo",
+      "alt-g m": [
+        "workspace::NewCenterTerminal",
+        {
+          "local": true
+        }
+      ]
+    }
+  },
+  {
+    "context": "Editor && mode == full",
+    "bindings": {
+      "ctrl-shift-k": "pane::ActivateNextItem",
+      "ctrl-shift-j": "pane::ActivatePreviousItem",
+      "ctrl-alt-k": "pane::SwapItemRight",
+      "ctrl-alt-j": "pane::SwapItemLeft",
+      "ctrl-shift-;": "pane::CloseActiveItem",
+      "ctrl-:": "pane::CloseActiveItem",
+      "ctrl-shift-e": "workspace::ToggleBottomDock",
+      "ctrl-shift-`": "workspace::NewCenterTerminal",
+      "ctrl-~": "workspace::NewCenterTerminal",
+      "alt-g p": "pane::TogglePinTab",
+      "alt-g j": "editor::GoToDefinition",
+      "alt-g a": "editor::FindAllReferences",
+      "alt-g k": "pane::GoBack",
+      "ctrl-alt-;": "editor::Hover",
+      "alt-g t": "workspace::NewCenterTerminal",
+      "alt-g s": "git_panel::Toggle",
+      "alt-g d": "git::Diff",
+      "alt-g e": "project_panel::Toggle",
+      "alt-g l": "workspace::ToggleLeftDock",
+      "alt-g r": "workspace::ToggleRightDock",
+      "alt-g z": "workspace::ToggleAllDocks",
+      "alt-g b": "git::Blame",
+      "ctrl-shift-f": "pane::DeploySearch",
+      "ctrl-shift-p": "command_palette::Toggle",
+      "alt-g f": "file_finder::Toggle",
+      "ctrl-x f": "file_finder::Toggle",
+      "ctrl-x ctrl-f": "file_finder::Toggle",
+      "ctrl-z": "editor::Undo",
+      "ctrl-shift-z": "editor::Redo",
+      "alt-g m": [
+        "workspace::NewCenterTerminal",
+        {
+          "local": true
+        }
+      ]
+    }
+  }
+]

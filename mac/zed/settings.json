@@ -1,0 +1,70 @@
+{
+  "diff_view_style": "split",
+  "base_keymap": "Emacs",
+  "auto_install_extensions": {
+    "neocmake": true,
+    "make": true,
+    "toml": true,
+    "dockerfile": true,
+    "docker-compose": true,
+    "ansible": true,
+    "puppet": true,
+    "ruby": true,
+    "kotlin": true,
+    "astro": true,
+    "scss": true,
+    "html": true,
+    "jinja2": true,
+    "sql": true,
+    "xml": true,
+    "ini": true,
+    "basher": true,
+    "csv": true
+  },
+  "diagnostics": {
+    "inline": {
+      "enabled": true
+    }
+  },
+  "theme": "Darker Dark+",
+  "cursor_shape": "block",
+  "show_whitespaces": "all",
+  "git": {
+    "inline_blame": {
+      "enabled": false
+    }
+  },
+  "semantic_tokens": "combined",
+  "preview_tabs": {
+    "enable_preview_from_file_finder": true
+  },
+  "tab_bar": {
+    "show_pinned_tabs_in_separate_row": true
+  },
+  "unstable.ui_density": "compact",
+  "ui_font_size": 13,
+  "buffer_font_size": 13,
+  "terminal": {
+    "option_as_meta": true
+  },
+  "git_panel": {
+    "dock": "left",
+    "group_by": "staging",
+    "entry_primary_click_action": "project_diff",
+    "file_icons": true,
+    "show_count_badge": true
+  },
+  "project_panel": {
+    "dock": "left"
+  },
+  "agent": {
+    "dock": "right"
+  },
+  "file_types": {
+    "C++": [
+      "hpp",
+      "ipp"
+    ]
+  },
+  "disable_ai": true
+}

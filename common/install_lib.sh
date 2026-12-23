@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
+# Shared by bash/install.sh and zsh/install.sh.
 
-add_source() 
+add_source()
 {
   # $1 = rc file, $2 = file to source, $3 = comment to place above
   local rc="$1" inc="$2" comment="$3"
@@ -13,9 +14,3 @@ add_source()
     printf '\n%s\nsource "%s"\n' "$comment" "$inc" >> "$rc"
   fi
 }
-
-add_source "$HOME/.bashrc" "$HOME/unixconfig/less_setup.sh" '# For less'
-add_source "$HOME/.bashrc" "$HOME/unixconfig/hist_setup.sh" '# For history'
-add_source "$HOME/.bashrc" "$HOME/unixconfig/prompt_setup.sh" '# For prompt'
-
-source $HOME/.bashrc

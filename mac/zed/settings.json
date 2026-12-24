@@ -44,6 +44,9 @@
   "unstable.ui_density": "compact",
   "ui_font_size": 13,
   "buffer_font_size": 13,
+  "buffer_font_features": {
+    "calt": false
+  },
   "terminal": {
     "option_as_meta": true
   },

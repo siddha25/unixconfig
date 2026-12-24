@@ -93,6 +93,8 @@
       "ctrl-x ctrl-f": "file_finder::Toggle",
       "ctrl-z": "editor::Undo",
       "ctrl-shift-z": "editor::Redo",
+      "ctrl-y": "editor::Paste",
+      "ctrl-k": "editor::CutToEndOfLine",
       "alt-g m": [
         "workspace::NewCenterTerminal",
         {
@@ -133,6 +135,9 @@
       "ctrl-x ctrl-f": "file_finder::Toggle",
       "ctrl-z": "editor::Undo",
       "ctrl-shift-z": "editor::Redo",
+      "ctrl-c": "editor::Copy",
+      "ctrl-y": "editor::Paste",
+      "ctrl-k": "editor::CutToEndOfLine",
       "alt-g m": [
         "workspace::NewCenterTerminal",
         {
